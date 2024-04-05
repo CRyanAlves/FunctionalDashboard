@@ -1,5 +1,6 @@
-import { User } from "@/graphql/User";
 import { AuthProvider } from "@refinedev/core";
+
+import { User } from "@/graphql/schema.types";
 
 import { API_URL, dataProvider } from "./data";
 
@@ -8,7 +9,7 @@ import { API_URL, dataProvider } from "./data";
  */
 export const authCredentials = {
   email: "michael.scott@dundermifflin.com",
-  password: "demodemo",
+  password: "123mudar",
 };
 
 export const authProvider: AuthProvider = {
